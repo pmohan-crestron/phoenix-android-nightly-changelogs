@@ -1,0 +1,10 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026120303
+===========================================================
+Generated on:** 2026-12-03 22:25 UTC
+Branch:** develop
+Previous commit SHA:** 5facdcd61cd6db547312d90d32e031cfb5c2dfbd
+===========================================================
+
+18f78cd7f8 [CHOME-133778] Crestron Spaces CI changes (#9837) (Mike Westendorf, 2026-12-03 14:58:24 -0500)
+8aee34dc1e Merge pull request #9832 from CrestronEng/merge-4.13-to-develop-10-2-26 (Jordan Silver, 2026-12-03 12:52:29 -0500)
+771089739c [CHOME-133743] Schedule Events Are Not Retained in End User App After Creation or Navigation Away from Schedule Page (#9827) (Tanu Priya Mishra, 2026-12-02 12:55:09 +0530)
