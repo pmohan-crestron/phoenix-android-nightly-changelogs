@@ -1,0 +1,9 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026120302
+===========================================================
+Generated on:** 2026-12-03 15:43 UTC
+Branch:** develop
+Previous commit SHA:** af4b7c52dc93ec6ffa4db8198ad24d8ac8110b09
+===========================================================
+
+5facdcd61c CHOME-127445 : Remove hardcoded Azure Artifacts PAT from build.gradle (#9826) (pkamat-crestron, 2026-12-03 12:34:21 +0530)
+2ffab65271 CHOME-133771: Add power-off countdown popup behind FEATURE_FLAG_MEDIA_WARMING_UP_DOWN (#9831) (Tanu Priya Mishra, 2026-12-03 11:27:24 +0530)
