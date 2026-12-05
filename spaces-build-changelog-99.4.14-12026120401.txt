@@ -1,0 +1,8 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026120401
+===========================================================
+Generated on:** 2026-12-05 03:37 UTC
+Branch:** develop
+Previous commit SHA:** 45af39c1478e3d13b1e2a70c3b73c55fdb24097b
+===========================================================
+
+240ac76cad Show "system is busy" message in commercial mode (#9820) (v-amorariu, 2026-12-04 14:30:37 +0200)
