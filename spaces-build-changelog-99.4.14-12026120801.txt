@@ -1,0 +1,8 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026120801
+===========================================================
+Generated on:** 2026-12-09 03:04 UTC
+Branch:** develop
+Previous commit SHA:** 05900297b107fa1df5bad4fd844ba4945f666f11
+===========================================================
+
+863ab7018f CHOME-133844: Room power-off from primary-screen footer (#9841) (Tanu Priya Mishra, 2026-12-08 15:51:55 +0530)
