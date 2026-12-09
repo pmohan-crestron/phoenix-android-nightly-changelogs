@@ -1,0 +1,18 @@
+99.4.8-12026120904 - Version 99.4.8-12026120904
+===========================================================
+**Generated on:** 2026-12-09 11:17 UTC
+**Branch:** nightly_yaml
+**Previous commit SHA:** 551693a30d76081594c29667e1bfb7bd9ac1b1a5
+===========================================================
+
+924e1b4cd3 Add RC YAML pipeline and blob upload template (pmohan-crestron, 2026-12-09 16:44:31 +0530)
+59d8c6a4e4 Add run-time build selection and Google Play toggle to nightly pipeline (pmohan-crestron, 2026-12-09 13:44:25 +0530)
+14010d6824 Temporarily compare changelog against successful run 1361 (pmohan-crestron, 2026-12-09 12:11:33 +0530)
+966d907614 Look up previous commit tracker on the running branch (pmohan-crestron, 2026-12-09 12:06:16 +0530)
+286608760a Sign TSW ABI APKs separately and disable Play upload (pmohan-crestron, 2026-12-09 12:04:15 +0530)
+9879f77202 Restore NextRcVersion and build_type pipeline variables (pmohan-crestron, 2026-12-09 11:32:15 +0530)
+179c724a2f Clone changelog repo into temp home to avoid stale directory (pmohan-crestron, 2026-12-09 11:25:23 +0530)
+1360c68e58 Read commit tracker from the nightly pipeline's own definition (pmohan-crestron, 2026-12-07 21:39:33 +0530)
+f916674fc7 Fix changelog script for Python 3.6 agents (pmohan-crestron, 2026-12-07 21:29:38 +0530)
+c3e6abbb9f Convert Android nightly classic pipeline to YAML templates (pmohan-crestron, 2026-12-07 20:59:10 +0530)
+48e1a37a5f Add nightly pipeline (Scott Thompson, 2026-11-23 16:15:08 -0600)
