@@ -1,0 +1,12 @@
+$(NextRcVersion)-$(build_type)2026120902 - Version $(NextRcVersion)-$(build_type)2026120902
+===========================================================
+**Generated on:** 2026-12-09 05:56 UTC
+**Branch:** nightly_yaml
+**Previous commit SHA:** 551693a30d76081594c29667e1bfb7bd9ac1b1a5
+===========================================================
+
+179c724a2f Clone changelog repo into temp home to avoid stale directory (pmohan-crestron, 2026-12-09 11:25:23 +0530)
+1360c68e58 Read commit tracker from the nightly pipeline's own definition (pmohan-crestron, 2026-12-07 21:39:33 +0530)
+f916674fc7 Fix changelog script for Python 3.6 agents (pmohan-crestron, 2026-12-07 21:29:38 +0530)
+c3e6abbb9f Convert Android nightly classic pipeline to YAML templates (pmohan-crestron, 2026-12-07 20:59:10 +0530)
+48e1a37a5f Add nightly pipeline (Scott Thompson, 2026-11-23 16:15:08 -0600)
