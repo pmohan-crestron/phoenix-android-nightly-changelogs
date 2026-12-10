@@ -1,0 +1,8 @@
+Phoenix Android Nightly – Version 99.4.14-12026120902
+===========================================================
+Generated on:** 2026-12-10 03:22 UTC
+Branch:** develop
+Previous commit SHA:** cc5580607ee0b7be4b733aac26e3d6a69b39b487
+===========================================================
+
+1f458fdcba CHOME-134152 Fix weather detail shifting the screen underneath on open (#9842) (sabtain-khan-crestron, 2026-12-09 13:32:56 -0600)
