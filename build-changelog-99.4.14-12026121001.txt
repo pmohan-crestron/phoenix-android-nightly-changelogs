@@ -1,0 +1,13 @@
+Phoenix Android Nightly – Version 99.4.14-12026121001
+===========================================================
+Generated on:** 2026-12-10 20:35 UTC
+Branch:** develop
+Previous commit SHA:** 1f458fdcba50807ab7f9173ffabc81ab3ec4aa51
+===========================================================
+
+40324e0638 CHOME-132128 [1/5] My2N Partner API client and encrypted setup store (#9847) (m-arif-crestron, 2026-12-10 14:26:55 -0600)
+bc877dec64 Make sure the tsw build (non cist) is only arm7.  CIST can still be arm 8 (#9856) (Scott Thompson, 2026-12-10 10:21:12 -0600)
+3d3d5f23ef feature:CHOME-133450:Android — Implement portrait source grid and expanded remote page layout (US-001) (#9858) (nlodhi-crestron, 2026-12-10 19:51:31 +0530)
+887e60df79  Fix local TSW staging builds by not requesting the weather feature API key. (#9843) (Domuta Darius, 2026-12-10 15:59:04 +0200)
+2c88bdfee9 CHOME-134116: Video page footer power-off  (#9857) (Tanu Priya Mishra, 2026-12-10 18:16:01 +0530)
+4b0e4682f7 CHOME-132080 - Rapid home screen widget reordering. (#9836) (Domuta Darius, 2026-12-10 11:27:44 +0200)
