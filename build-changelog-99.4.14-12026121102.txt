@@ -1,0 +1,41 @@
+Phoenix Android Nightly – Version 99.4.14-12026121102
+===========================================================
+Generated on:** 2026-12-11 17:04 UTC
+Branch:** CHOME-132128-base-rebased
+Previous commit SHA:** 4f5eabaf337330ca7b47cc511c106a867a03bcc4
+===========================================================
+
+0836c95a89 Remove unused QueryDoorStationVideoView use case from module (m-arif-crestron, 2026-12-10 12:47:22 -0600)
+7ed92c201b CHOME-132128 Sync My2N push ownership fix (m-arif-crestron, 2026-12-10 12:01:57 -0600)
+41b12a816c CHOME-132128 Sync setup repository review fixes (m-arif-crestron, 2026-12-10 11:34:16 -0600)
+02f4ddcbab CHOME-132128 Address Developer Options setup review (m-arif-crestron, 2026-12-10 11:33:43 -0600)
+3f5ac6b77f CHOME-132128 Sync KDoc updates from parent branch (m-arif-crestron, 2026-12-09 12:06:31 -0600)
+e99cc57bdc CHOME-132128 Clarify non-obvious behavior with KDoc (m-arif-crestron, 2026-12-09 12:06:31 -0600)
+7ece925759 CHOME-132128 Sync My2N push ownership fix (m-arif-crestron, 2026-12-10 12:01:56 -0600)
+798c66c16e CHOME-132128 Sync My2N review fixes from stack 4 (m-arif-crestron, 2026-12-09 11:56:22 -0600)
+4b0d6b6f3a CHOME-132128 Sync My2N push ownership fix (m-arif-crestron, 2026-12-10 12:01:56 -0600)
+e1f7c73903 CHOME-132128 Add author and date to setup screen TODOs (m-arif-crestron, 2026-12-09 11:55:22 -0600)
+67f5ae6200 CHOME-132128 Keep recognized My2N pushes out of notification fallback (m-arif-crestron, 2026-12-10 12:01:56 -0600)
+6a71a9e2fe CHOME-132128 Add temporary 2N setup screen to Developer Options (m-arif-crestron, 2026-12-08 15:40:50 -0600)
+91c2d98bd1 CHOME-132128 Sync live call review fixes (m-arif-crestron, 2026-12-10 11:34:16 -0600)
+92de8f5942 CHOME-132128 Sync call intake review fixes (m-arif-crestron, 2026-12-10 11:33:49 -0600)
+a0f635c1a1 CHOME-132128 Address My2N call intake review (m-arif-crestron, 2026-12-10 11:33:43 -0600)
+1d2c8c8670 CHOME-132128 Cover My2N setup success and recovery (m-arif-crestron, 2026-12-10 11:33:43 -0600)
+7ae5e9c30d CHOME-132128 Address live call UI review (m-arif-crestron, 2026-12-10 11:33:43 -0600)
+d694c19ee0 CHOME-132128 Sync KDoc updates from parent branch (m-arif-crestron, 2026-12-09 12:06:31 -0600)
+f932c892b8 CHOME-132128 Sync KDoc updates from parent branch (m-arif-crestron, 2026-12-09 12:06:30 -0600)
+71925dd205 CHOME-132128 Sync KDoc updates from parent branch (m-arif-crestron, 2026-12-09 12:06:31 -0600)
+f61e10fbbe CHOME-132128 Clarify non-obvious behavior with KDoc (m-arif-crestron, 2026-12-09 12:06:31 -0600)
+d5fe660ca4 CHOME-132128 Clarify non-obvious behavior with KDoc (m-arif-crestron, 2026-12-09 12:06:30 -0600)
+7864ccbd9c CHOME-132128 Clarify non-obvious behavior with KDoc (m-arif-crestron, 2026-12-09 12:06:30 -0600)
+1c0906f12b CHOME-132128 Clarify non-obvious behavior with KDoc (m-arif-crestron, 2026-12-09 12:06:30 -0600)
+63d4ef3991 CHOME-132128 Sync My2N review fixes from stack 3 (m-arif-crestron, 2026-12-09 11:56:22 -0600)
+d42f8b92a3 CHOME-132128 Fail 2N setup when the company's FCM project differs from the app's (m-arif-crestron, 2026-12-08 16:20:21 -0600)
+076642b9c1 CHOME-132128 Add author and date to setup repository TODOs (m-arif-crestron, 2026-12-09 11:55:22 -0600)
+2828a9abc8 CHOME-132128 Add temporary 2N door station setup repository (m-arif-crestron, 2026-12-08 15:37:58 -0600)
+df3ecbab62 CHOME-132128 Sync My2N review fixes from stack 2 (m-arif-crestron, 2026-12-09 11:56:06 -0600)
+5c74955bfc CHOME-132128 Sync My2N review fixes from stack 1 (m-arif-crestron, 2026-12-09 11:55:41 -0600)
+4e682b6a18 CHOME-132128 Show My2N call media in the door station call screen (m-arif-crestron, 2026-12-08 15:37:18 -0600)
+0839f38bd4 CHOME-132128 Receive My2N door station calls (m-arif-crestron, 2026-12-08 15:36:08 -0600)
+07371f89c9 CHOME-132128 Address My2N setup review feedback (m-arif-crestron, 2026-12-09 11:55:21 -0600)
+976d97f204 CHOME-132128 Add My2N Partner API client and encrypted setup store (m-arif-crestron, 2026-12-08 15:34:48 -0600)
