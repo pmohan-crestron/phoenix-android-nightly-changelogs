@@ -1,0 +1,11 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026121102
+===========================================================
+Generated on:** 2026-12-12 03:05 UTC
+Branch:** develop
+Previous commit SHA:** 40324e06388cd9e7b3730842d1600babd668c8b5
+===========================================================
+
+4f5eabaf33 CHOME-134548: [Mics] Change gain color to red if negative (#9867) (Justin Aloor, 2026-12-11 19:44:57 +0530)
+cdbb25af71 CHOME-134553: Dark Mode: Mute button color tint to be white. (#9868) (Justin Aloor, 2026-12-11 19:43:41 +0530)
+ddbda15511 Fix the spaces room climate tile for thermostats without modes, offline and setpoints (#9839) (v-amorariu, 2026-12-11 16:09:51 +0200)
+99757c3fde [CHOME-134126] Individual display power-off multi-display (#9866) (Tanu Priya Mishra, 2026-12-11 17:15:31 +0530)
