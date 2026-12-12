@@ -1,0 +1,12 @@
+Phoenix Android Nightly – Version 99.4.14-12026121103
+===========================================================
+Generated on:** 2026-12-12 03:20 UTC
+Branch:** develop
+Previous commit SHA:** 0836c95a893fd5d5b2ab4caa8044a21dcaa5e4a7
+===========================================================
+
+4f5eabaf33 CHOME-134548: [Mics] Change gain color to red if negative (#9867) (Justin Aloor, 2026-12-11 19:44:57 +0530)
+cdbb25af71 CHOME-134553: Dark Mode: Mute button color tint to be white. (#9868) (Justin Aloor, 2026-12-11 19:43:41 +0530)
+ddbda15511 Fix the spaces room climate tile for thermostats without modes, offline and setpoints (#9839) (v-amorariu, 2026-12-11 16:09:51 +0200)
+99757c3fde [CHOME-134126] Individual display power-off multi-display (#9866) (Tanu Priya Mishra, 2026-12-11 17:15:31 +0530)
+40324e0638 CHOME-132128 [1/5] My2N Partner API client and encrypted setup store (#9847) (m-arif-crestron, 2026-12-10 14:26:55 -0600)
