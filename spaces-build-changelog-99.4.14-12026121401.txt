@@ -1,0 +1,11 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026121401
+===========================================================
+Generated on:** 2026-12-15 03:40 UTC
+Branch:** develop
+Previous commit SHA:** 4f5eabaf337330ca7b47cc511c106a867a03bcc4
+===========================================================
+
+e2e04b35ef CHOME-134510: Whole House Lights uses the Rooms compact grid and tighter spacing (#9865) (Sravanth AV, 2026-12-14 12:25:35 -0600)
+812b618f85 [ S3/S9 ]Feature/CHOME-132136- whole house shades scenes (#9777) (Sravanth AV, 2026-12-14 10:44:02 -0600)
+dc791943c2 CHOME-134550: App crashes on selecting Living room on Emulated server. (#9869) (Justin Aloor, 2026-12-14 17:50:46 +0530)
+90bfb22046 CHOME-134312: Tracking and Framing text is cut off on TS-1080R (#9859) (Justin Aloor, 2026-12-14 16:55:48 +0530)
