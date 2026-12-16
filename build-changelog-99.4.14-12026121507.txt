@@ -1,0 +1,13 @@
+Phoenix Android Nightly – Version 99.4.14-12026121507
+===========================================================
+Generated on:** 2026-12-16 03:18 UTC
+Branch:** develop
+Previous commit SHA:** e2e04b35efdc8eea78867319276c2506f490ab0c
+===========================================================
+
+4d0bb2dbb9 [S4-S8/S9] [CHOME-132139] [Android] WH Shades: group controls, room feedback, navigation and reordering (#9797) (Sravanth AV, 2026-12-15 08:05:55 -0600)
+69bc794822 CHOME-127751: Show Warming Up and Cooling Down on video tile (#9873) (Tanu Priya Mishra, 2026-12-15 18:26:26 +0530)
+e74b3e3fea CHOME-134815 Align Rapid Lights automation IDs with iOS (#9872) (v-amorariu, 2026-12-15 14:22:48 +0200)
+299670dc84 CHOME-134814 Align Rapid Shades automation IDs with iOS (#9871) (v-amorariu, 2026-12-15 13:17:54 +0200)
+15736e050f Show heat and cool call icon on the spaces room climate tile (#9853) (v-amorariu, 2026-12-15 12:06:07 +0200)
+abc7ac1564 CHOME-134797 Add ADR 0009: Compose automation identifiers use the iOS strings (#9870) (v-amorariu, 2026-12-15 12:00:27 +0200)
