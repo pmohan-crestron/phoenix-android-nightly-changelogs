@@ -1,0 +1,10 @@
+Phoenix Android Nightly – Version 99.4.14-12026121601
+===========================================================
+Generated on:** 2026-12-17 03:10 UTC
+Branch:** develop
+Previous commit SHA:** 4d0bb2dbb987539da1665dc63438131b11c91049
+===========================================================
+
+acafa8ea13 CHOME-132069: Add the demo connection fakes, the demo house information and the demo-graph harness (#9863) (Steven Morris, 2026-12-16 16:02:41 -0800)
+3d244b242a CHOME-134928, CHOME-134930: Show Warming Up and Cooling Down overlay on display cards (#9878) (Tanu Priya Mishra, 2026-12-16 19:26:24 +0530)
+b76e10ea09 [CHOME-134447] Room name overlaps other UI elements on Remote in landscape mode on TSW (#9875) (Tanu Priya Mishra, 2026-12-16 12:09:45 +0530)
