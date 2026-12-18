@@ -1,0 +1,13 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026121701
+===========================================================
+Generated on:** 2026-12-18 03:56 UTC
+Branch:** develop
+Previous commit SHA:** acafa8ea1319ac6bb6c25fe679bce21644b74176
+===========================================================
+
+46779e1a71 CHOME-132079 - Rapid room details screen subsystem widgets reordering. (#9874) (Domuta Darius, 2026-12-17 16:48:38 +0200)
+5636a8cc3a CHOME-134922: NO_STEPPER_NO_MUTE case is not available (#9880) (Justin Aloor, 2026-12-17 15:24:11 +0530)
+9e4f94f8fe CHOME-134813 Align Microphones automation IDs with iOS (#9876) (v-amorariu, 2026-12-17 10:59:59 +0200)
+fb0f41afaf CHOME-134797 ADR 0009: QE adopts renamed tags without a mapping sign-off (#9877) (v-amorariu, 2026-12-17 10:59:36 +0200)
+46670ec36c CHOME-134810 Align Rapid Cameras automation IDs with iOS (#9879) (v-amorariu, 2026-12-17 10:59:07 +0200)
+1b85d93598 CHOME-134399 Room Lighting: align with PO review (LPG-BR-56, LPG-BR-66) (#9864) (Sravanth AV, 2026-12-17 00:42:26 -0600)
