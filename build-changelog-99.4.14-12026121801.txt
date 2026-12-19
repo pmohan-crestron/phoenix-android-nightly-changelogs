@@ -1,0 +1,10 @@
+Phoenix Android Nightly – Version 99.4.14-12026121801
+===========================================================
+Generated on:** 2026-12-19 03:05 UTC
+Branch:** develop
+Previous commit SHA:** 46779e1a712b13504595ad1df87e8fd3115b8f80
+===========================================================
+
+0a7d97b0fd AGENTS.md: require KDoc on public API and drop comments that only restate the code (#9883) (Steven Morris, 2026-12-18 13:35:39 -0800)
+ea9c45c8ec feature:CHOME-133470:Android — Implement the expanded remote card in … (#9884) (nlodhi-crestron, 2026-12-18 18:29:18 +0530)
+bc7248c2c2 CHOME-135015, CHOME-135017: Show display Warming Up/Ready toasts and lock controls while warming up (#9882) (Tanu Priya Mishra, 2026-12-18 16:36:10 +0530)
