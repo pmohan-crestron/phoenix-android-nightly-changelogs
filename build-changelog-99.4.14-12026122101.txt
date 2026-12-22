@@ -1,0 +1,17 @@
+Phoenix Android Nightly – Version 99.4.14-12026122101
+===========================================================
+Generated on:** 2026-12-22 03:06 UTC
+Branch:** develop
+Previous commit SHA:** 0a7d97b0fd2f999e0b85d6103445d6debe120d73
+===========================================================
+
+45d33f7309 Merge pull request #9881 from CrestronEng/merge-4.13-to-develop-12-16 (Jordan Silver, 2026-12-21 14:47:07 -0500)
+63bb6acf70 CHOME-132128 [2/5] Receive My2N door station calls (#9848) (m-arif-crestron, 2026-12-21 08:40:58 -0600)
+acbe96ca0a Merge branch 'release/4.13' of https://github.com/CrestronEng/mobile-android-phoenix into merge-4.13-to-develop-12-16 (jsilver, 2026-12-16 15:32:10 -0500)
+c17be7bd3a [CHOME-133743] Schedule Events Are Not Retained in End User App After Creation or Navigation Away from Schedule Page (#9827) (Tanu Priya Mishra, 2026-12-02 12:55:09 +0530)
+162830c3f3 CHOME-127767 Keep cloud member info when a device has missing or inva… (#9764) (pkamat-crestron, 2026-11-16 16:48:09 +0530)
+2d45615060 CHOME-131023: X80-Unable to edit and add favorite Channels (#9765) (Justin Aloor, 2026-11-16 15:42:30 +0530)
+afcaab2dcc [CHOME-128565] Android Touch Panels - Signed-In Music Profile Account… (#9748) (Tanu Priya Mishra, 2026-11-16 11:34:37 +0530)
+72a4265e90 Incorporate the changes that allow the build to access dependencies on the cloud devops server (#9768) (Scott Thompson, 2026-11-13 14:25:48 -0600)
+1fed9b4386 CHOME-125362: Fix German translation for doorslib_closeGarageTitle (#9744) (Veeranna Iyle, 2026-11-06 19:47:05 +0530)
+7b94ca5329 CHOME-131701 Enable FEATURE_FLAG_RAPID_MULTIPLE_DISPLAYS_V2 in FeatureFlagsRC (#9746) (Veeranna Iyle, 2026-11-06 19:32:51 +0530)
