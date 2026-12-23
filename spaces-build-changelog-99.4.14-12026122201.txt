@@ -1,0 +1,12 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026122201
+===========================================================
+Generated on:** 2026-12-23 03:45 UTC
+Branch:** develop
+Previous commit SHA:** 45d33f73098f673ee3f3c9eca06ad3a5216a11aa
+===========================================================
+
+f183c1f472 Merge pull request #9886 from CrestronEng/task/edgecase-for-warming-cooling (asingh-crestron, 2026-12-22 16:59:31 +0530)
+1c3e3b6152 CHOME-135140 Enable Rapid Home and Rapid Rooms List flags (default + Nightly) (#9885) (Veeranna Iyle, 2026-12-22 12:33:50 +0530)
+2f8490ff34 [CHOME-135015] Merge origin/develop into task/edgecase-for-warming-cooling (asingh-crestron, 2026-12-21 17:05:07 +0530)
+d550149c1b CHOME-135015, CHOME-135017: Fix power transition UI on small screens and address review feedback (Tanu Priya Mishra, 2026-12-18 22:03:26 +0530)
+77c2adb511 CHOME-135015, CHOME-135017: Truncate long display names, show warm-up toast only on single display screen, tune spacing (Tanu Priya Mishra, 2026-12-18 19:56:16 +0530)
