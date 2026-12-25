@@ -1,0 +1,9 @@
+Crestron Spaces Android Nightly – Version 99.4.14-12026122401
+===========================================================
+Generated on:** 2026-12-25 03:09 UTC
+Branch:** develop
+Previous commit SHA:** ef8ae249bac0d144f530c6ac0e413f1c74804eb4
+===========================================================
+
+ddfd107858 CHOME-134919 - Fix the 15 inch panel Scaling. (#9887) (Domuta Darius, 2026-12-24 08:22:32 +0200)
+2ccf14426c CHOME-133101 - Exclude doors in user-hidden rooms from the Home doors tile Close all (#9889) (Domuta Darius, 2026-12-24 08:22:14 +0200)
